@@ -1,1 +1,1 @@
-Make sure to visit [our site!](https://rdil.github.io/area4)
+Make sure to visit [our GitHub pages site!](https://rdil.github.io/area4)
