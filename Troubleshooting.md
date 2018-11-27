@@ -1,7 +1,7 @@
 # Troubleshooting  
 Common issues and solutions:  
 
-* My code fails on the `import area4` line, what do I do?
+* My code fails on the `import area4` line, what do I do?  
 If you are on MacOS, these issues are very common and no fix is known right now.  If you aren't on MacOS, please open an issue.  
 
 * `pip` commands give me errors!  Any help?  
