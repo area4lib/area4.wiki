@@ -1,6 +1,8 @@
 Welcome to the area4 wiki!
 
 Pages:
--------
-Name: Link
--------
+---  
+name: Link  
+Docs: https://github.com/RDIL/area4/wiki/Docs
+
+---  
